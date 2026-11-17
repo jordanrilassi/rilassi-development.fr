@@ -1,0 +1,20 @@
+/* Dartee — compléments à /style.css pour les pages de secours des liens. */
+.dartee { max-width: 520px; margin: 0 auto; text-align: center; }
+.dartee .logo { display: block; width: 88px; height: 88px; margin: 0 auto 20px; color: var(--accent); }
+.dartee .app-name { margin: 0 0 4px; font-weight: 700; font-size: 0.85rem; letter-spacing: 0.18em; text-transform: uppercase; color: var(--accent); }
+.dartee h1 { font-size: 1.75rem; }
+.dartee p { color: var(--muted); }
+.dartee .panel { margin-top: 32px; background: var(--card); border: 1px solid var(--border); border-radius: 14px; padding: 22px; }
+.dartee .panel h2 { margin: 0 0 14px; font-size: 1.05rem; }
+.stores { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.store {
+  display: flex; flex-direction: column; align-items: center; justify-content: center;
+  min-height: 56px; padding: 10px 12px; border-radius: 12px;
+  border: 1px solid var(--border); color: var(--text); font-weight: 600; text-decoration: none;
+}
+a.store { background: var(--accent); border-color: var(--accent); color: var(--bg); }
+.store.soon { opacity: 0.7; cursor: default; }
+.store small { font-weight: 500; font-size: 0.78rem; color: var(--muted); }
+.dartee .hint { font-size: 0.9rem; margin-top: 24px; }
+[hidden] { display: none !important; }
+@media (max-width: 360px) { .stores { grid-template-columns: 1fr; } .dartee h1 { font-size: 1.45rem; } }

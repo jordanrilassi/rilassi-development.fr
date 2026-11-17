@@ -1,53 +1,58 @@
 <!DOCTYPE html>
-<html lang="fr" data-view="notfound">
+<html lang="fr">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <meta name="robots" content="noindex, nofollow">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
   <meta name="referrer" content="no-referrer">
   <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
-  <meta name="theme-color" content="#07080f">
   <title>Page introuvable — Rilassi Development</title>
-  <link rel="stylesheet" href="/dartee/fallback.css">
-  <script src="/dartee/fallback.js" defer></script>
+  <link rel="stylesheet" href="/style.css">
+  <link rel="stylesheet" href="/dartee/dartee.css">
+  <script src="/dartee/stores.js" defer></script>
+  <script src="/dartee/route.js" defer></script>
 </head>
 <body>
-  <main class="card">
-    <svg class="logo" data-only="app" viewBox="0 0 64 64" aria-hidden="true" focusable="false">
-      <circle cx="32" cy="32" r="29" fill="none" stroke="#22e3ff" stroke-width="3"/>
-      <circle cx="32" cy="32" r="19" fill="none" stroke="#ff3df2" stroke-width="3"/>
-      <circle cx="32" cy="32" r="9" fill="none" stroke="#22e3ff" stroke-width="3"/>
-      <circle cx="32" cy="32" r="3.5" fill="#b6ff3d"/>
-    </svg>
-    <p class="brand" data-only="app">Dartee</p>
-    <p class="brand" data-only="notfound">Rilassi Development</p>
+  <div class="wrap">
+    <header class="site">
+      <a class="brand" href="/">Rilassi Development</a>
+    </header>
 
-    <div data-only="app">
-      <h1 data-i18n="title">Ce lien s'ouvre dans l'app Dartee</h1>
-      <p data-if="valid" data-only="m" data-i18n="m_desc">Un match de fléchettes a été partagé avec vous. Ouvrez-le dans Dartee pour le récupérer sur votre téléphone.</p>
-      <p data-if="valid" data-only="claim" data-i18n="claim_desc">Ce lien permet de lier votre joueur à votre compte Dartee. Ouvrez-le dans l'app pour finaliser la liaison.</p>
-      <p data-if="invalid" data-i18n="invalid">Ce lien semble incomplet. Demandez à la personne qui vous l'a envoyé de le partager à nouveau.</p>
-
-      <a id="open" class="btn primary" hidden data-i18n="open">Ouvrir dans Dartee</a>
-      <p class="hint" data-if="valid" data-i18n="hint">Rien ne se passe ? Installez d'abord Dartee, puis rouvrez ce lien.</p>
-
-      <section class="stores">
-        <h2 data-i18n="get">Pas encore l'app ?</h2>
-        <div class="store-row">
-          <span id="store-ios" class="btn store soon" aria-disabled="true"><span>App Store</span><small data-i18n="soon">Bientôt disponible</small></span>
-          <span id="store-android" class="btn store soon" aria-disabled="true"><span>Google Play</span><small data-i18n="soon">Bientôt disponible</small></span>
-        </div>
+    <main>
+      <section id="notfound">
+        <h1>Page introuvable</h1>
+        <p class="lead">La page demandée n'existe pas ou a été déplacée.</p>
+        <p><a href="/">Retour à l'accueil</a></p>
       </section>
-    </div>
 
-    <div data-only="notfound">
-      <h1 data-i18n="nf_title">Page introuvable</h1>
-      <p data-i18n="nf_desc">La page demandée n'existe pas ou a été déplacée.</p>
-      <a class="btn ghost" href="/" data-i18n="home">Retour à l'accueil</a>
-    </div>
-  </main>
-  <footer>
-    <a href="/">Rilassi Development</a> · <a href="/mentions-legales.html" data-i18n="legal">Mentions légales</a>
-  </footer>
+      <section class="dartee" id="dartee" hidden>
+        <svg class="logo" viewBox="0 0 64 64" aria-hidden="true" focusable="false">
+          <circle cx="32" cy="32" r="29" fill="none" stroke="currentColor" stroke-width="3"/>
+          <circle cx="32" cy="32" r="19" fill="none" stroke="currentColor" stroke-width="3" opacity="0.6"/>
+          <circle cx="32" cy="32" r="9" fill="none" stroke="currentColor" stroke-width="3"/>
+          <circle cx="32" cy="32" r="3.5" fill="currentColor"/>
+        </svg>
+        <p class="app-name">Dartee</p>
+        <h1>Ce lien s'ouvre dans l'app Dartee</h1>
+        <p>Dartee est un compteur de fléchettes pour iPhone et Android. Ce lien est fait pour être ouvert directement dans l'application.</p>
+
+        <div class="panel">
+          <h2>Bientôt disponible</h2>
+          <p>Dartee arrive bientôt sur l'App Store et Google Play.</p>
+          <div class="stores">
+            <span id="store-ios" class="store soon" aria-disabled="true"><span class="store-name">App Store</span><small>Bientôt disponible</small></span>
+            <span id="store-android" class="store soon" aria-disabled="true"><span class="store-name">Google Play</span><small>Bientôt disponible</small></span>
+          </div>
+        </div>
+
+        <p class="hint">Dartee est déjà installée ? Rouvrez ce lien depuis l'application où vous l'avez reçu (Messages, WhatsApp, e-mail…).</p>
+      </section>
+    </main>
+
+    <footer class="site">
+      <span>© 2026 Rilassi Development</span>
+      <a href="/mentions-legales.html">Mentions légales</a>
+    </footer>
+  </div>
 </body>
 </html>
