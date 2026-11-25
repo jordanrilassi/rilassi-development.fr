@@ -4,7 +4,6 @@
     "namespace": "android_app",
     "package_name": "com.rilassi.development.darts",
     "sha256_cert_fingerprints": [
-      "<SHA256_PLAY_APP_SIGNING>",
       "77:60:9E:3A:BB:CB:3E:9E:47:46:9B:11:8B:DC:F7:72:92:46:36:0E:4A:F8:24:B2:D2:C9:F2:33:5B:C6:8C:0F"
     ]
   }

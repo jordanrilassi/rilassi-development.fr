@@ -3,8 +3,7 @@
     "details": [{
       "appIDs": ["YG8S4S73Q4.com.rilassi.development.darts"],
       "components": [
-        { "/": "/dartee/m" },
-        { "/": "/dartee/claim/*" }
+        { "/": "/dartee/m" }
       ]
     }]
   }
