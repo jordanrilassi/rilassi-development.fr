@@ -18,7 +18,6 @@ a.store { background: var(--accent); border-color: var(--accent); color: var(--b
 .dartee .hint { font-size: 0.9rem; margin-top: 24px; }
 [hidden] { display: none !important; }
 /* Politique de confidentialité (confidentialite.html, privacy.html) */
-.page-logo { display: block; width: 88px; height: 88px; margin-bottom: 20px; color: var(--accent); }
 .lang-switch { margin: 0 0 24px; font-size: 0.95rem; }
 .summary { background: var(--card); border: 1px solid var(--border); border-radius: 14px; padding: 6px 22px; margin: 24px 0; }
 .summary ul { margin: 12px 0; }
