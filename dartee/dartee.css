@@ -17,4 +17,10 @@ a.store { background: var(--accent); border-color: var(--accent); color: var(--b
 .store small { font-weight: 500; font-size: 0.78rem; color: var(--muted); }
 .dartee .hint { font-size: 0.9rem; margin-top: 24px; }
 [hidden] { display: none !important; }
+/* Politique de confidentialité (confidentialite.html, privacy.html) */
+.page-logo { display: block; width: 88px; height: 88px; margin-bottom: 20px; color: var(--accent); }
+.lang-switch { margin: 0 0 24px; font-size: 0.95rem; }
+.summary { background: var(--card); border: 1px solid var(--border); border-radius: 14px; padding: 6px 22px; margin: 24px 0; }
+.summary ul { margin: 12px 0; }
+.note { border-left: 3px solid var(--accent); padding: 2px 0 2px 14px; }
 @media (max-width: 360px) { .stores { grid-template-columns: 1fr; } .dartee h1 { font-size: 1.45rem; } }
