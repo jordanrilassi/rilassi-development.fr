@@ -1,10 +1,13 @@
-[{
-  "relation": ["delegate_permission/common.handle_all_urls"],
-  "target": {
-    "namespace": "android_app",
-    "package_name": "com.rilassi.development.darts",
-    "sha256_cert_fingerprints": [
-      "77:60:9E:3A:BB:CB:3E:9E:47:46:9B:11:8B:DC:F7:72:92:46:36:0E:4A:F8:24:B2:D2:C9:F2:33:5B:C6:8C:0F"
-    ]
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.rilassi.development.darts",
+      "sha256_cert_fingerprints": [
+        "1E:E9:C6:68:85:1D:68:1A:4C:4C:CD:D4:26:1A:A4:4F:09:2A:C9:C8:2F:C8:16:D5:47:15:3A:4C:84:DC:24:63",
+        "77:60:9E:3A:BB:CB:3E:9E:47:46:9B:11:8B:DC:F7:72:92:46:36:0E:4A:F8:24:B2:D2:C9:F2:33:5B:C6:8C:0F"
+      ]
+    }
   }
-}]
+]
