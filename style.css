@@ -46,3 +46,11 @@ a { color: var(--accent); }
 ul { padding-left: 20px; }
 footer.site { margin-top: 64px; padding-top: 20px; border-top: 1px solid var(--border); font-size: 0.85rem; color: var(--muted); display: flex; justify-content: space-between; flex-wrap: wrap; gap: 8px; }
 footer.site a { color: var(--muted); }
+.app .store-links { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin: 14px 0 10px; }
+.app .store-link { display: inline-block; padding: 6px 14px; border-radius: 999px; font-size: 0.88rem; font-weight: 600; text-decoration: none; border: 1px solid var(--accent); background: var(--accent); color: var(--bg); }
+.app a.store-link:hover { opacity: 0.88; }
+.app .store-link.soon { background: transparent; border-color: var(--border); color: var(--muted); cursor: default; }
+.app .store-link small { font-weight: 500; font-size: 0.78rem; }
+/* Badges officiels App Store / Google Play : ne pas modifier l'image, seulement sa hauteur. */
+.store-badge { display: inline-block; line-height: 0; }
+.store-badge img { display: block; height: 40px; width: auto; }

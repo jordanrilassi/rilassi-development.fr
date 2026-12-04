@@ -12,18 +12,28 @@ var DARTEE_STORE_URLS = {
   googlePlay: null  // ex. 'https://play.google.com/store/apps/details?id=com.rilassi.development.darts'
 };
 
+var DARTEE_STORE_BADGES = {
+  ios: { src: '/img/badges/app-store-fr.svg', alt: "Télécharger dans l'App Store" },
+  android: { src: '/img/badges/google-play-fr.png', alt: 'Disponible sur Google Play' }
+};
+
 document.addEventListener('DOMContentLoaded', function () {
-  var map = { 'store-ios': DARTEE_STORE_URLS.appStore, 'store-android': DARTEE_STORE_URLS.googlePlay };
-  Object.keys(map).forEach(function (id) {
-    var el = document.getElementById(id);
-    var url = map[id];
-    if (!el || !url) return;
+  var map = { ios: DARTEE_STORE_URLS.appStore, android: DARTEE_STORE_URLS.googlePlay };
+  // Remplace chaque [data-store] (page Dartee et page d'accueil) par le badge officiel du store.
+  Array.prototype.forEach.call(document.querySelectorAll('[data-store]'), function (el) {
+    var store = el.getAttribute('data-store');
+    var url = map[store];
+    if (!url) return;
     var a = document.createElement('a');
-    a.id = id;
-    a.className = 'store';
+    if (el.id) a.id = el.id;
+    a.className = 'store-badge';
     a.href = url;
     a.rel = 'noreferrer noopener';
-    a.textContent = el.querySelector('.store-name').textContent;
+    var img = document.createElement('img');
+    img.src = DARTEE_STORE_BADGES[store].src;
+    img.alt = DARTEE_STORE_BADGES[store].alt;
+    img.height = 40;
+    a.appendChild(img);
     el.parentNode.replaceChild(a, el);
   });
 });
