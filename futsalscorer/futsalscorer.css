@@ -1,0 +1,2 @@
+/* Encadré de contact de la page d'assistance (même style que l'encadré résumé de Dartee). */
+.summary { background: var(--card); border: 1px solid var(--border); border-radius: 14px; padding: 6px 22px; margin: 24px 0; }
