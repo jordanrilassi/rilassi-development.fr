@@ -1,0 +1,5 @@
+/* Grosso Modo : indigo de l'app (#3D4AB8), éclairci en mode sombre. */
+:root { --accent: #3D4AB8; }
+@media (prefers-color-scheme: dark) { :root { --accent: #A9B1FF; } }
+.summary { background: var(--card); border: 1px solid var(--border); border-radius: 14px; padding: 6px 22px; margin: 24px 0; }
+.summary ul { margin: 12px 0; }
