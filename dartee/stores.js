@@ -9,7 +9,7 @@
  */
 var DARTEE_STORE_URLS = {
   appStore: 'https://apps.apple.com/fr/app/dartee-compteur-fl%C3%A9chettes/id6843958116',
-  googlePlay: null  // ex. 'https://play.google.com/store/apps/details?id=com.rilassi.development.darts'
+  googlePlay: 'https://play.google.com/store/apps/details?id=com.rilassi.development.darts'
 };
 
 var DARTEE_STORE_BADGES = {
