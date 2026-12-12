@@ -8,8 +8,8 @@
  * et ne fait aucune requête réseau.
  */
 var DARTEE_STORE_URLS = {
-  appStore: null,   // ex. 'https://apps.apple.com/app/idXXXXXXXXXX'
-  googlePlay: null  // ex. 'https://play.google.com/store/apps/details?id=com.rilassi.development.darts'
+  appStore: 'https://apps.apple.com/fr/app/dartee-compteur-fl%C3%A9chettes/id6843958116',
+  googlePlay: 'https://play.google.com/store/apps/details?id=com.rilassi.development.darts'
 };
 
 var DARTEE_STORE_BADGES = {
