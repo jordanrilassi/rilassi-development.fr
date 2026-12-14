@@ -28,3 +28,6 @@
 /* Suppression du compte */
 .note { border-left: 3px solid var(--accent); padding: 2px 0 2px 14px; }
 @media (max-width: 360px) { .stores { grid-template-columns: 1fr; } .grossomodo h1 { font-size: 1.45rem; } }
+/* Page de repli des liens d'invitation (404.html, /grossomodo/ami/<CODE>) */
+.grossomodo .code-ami { margin: 4px 0 12px; font-size: 1.9rem; font-weight: 700; letter-spacing: 0.12em; color: var(--accent); font-variant-numeric: tabular-nums; }
+.grossomodo .hint { font-size: 0.9rem; margin-top: 24px; }
