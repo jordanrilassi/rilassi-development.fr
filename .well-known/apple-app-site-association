@@ -1,10 +1,18 @@
 {
   "applinks": {
-    "details": [{
-      "appIDs": ["YG8S4S73Q4.com.rilassi.development.darts"],
-      "components": [
-        { "/": "/dartee/m" }
-      ]
-    }]
+    "details": [
+      {
+        "appIDs": ["YG8S4S73Q4.com.rilassi.development.darts"],
+        "components": [
+          { "/": "/dartee/m" }
+        ]
+      },
+      {
+        "appIDs": ["YG8S4S73Q4.com.rilassi.development.grossomodo"],
+        "components": [
+          { "/": "/grossomodo/ami/*", "comment": "Liens d'invitation entre amis" }
+        ]
+      }
+    ]
   }
 }

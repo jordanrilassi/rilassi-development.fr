@@ -11,6 +11,8 @@
   <link rel="stylesheet" href="/dartee/dartee.css">
   <script src="/dartee/stores.js?v=3" defer></script>
   <script src="/dartee/route.js" defer></script>
+  <script src="/grossomodo/stores.js?v=1" defer></script>
+  <script src="/grossomodo/route.js?v=1" defer></script>
 </head>
 <body>
   <div class="wrap">
@@ -46,6 +48,30 @@
         </div>
 
         <p class="hint">Dartee est déjà installée ? Rouvrez ce lien depuis l'application où vous l'avez reçu (Messages, WhatsApp, e-mail…).</p>
+      </section>
+
+      <section class="grossomodo" id="grossomodo" hidden>
+        <img class="page-icon" src="/img/grossomodo.png" alt="Icône de Grosso Modo" width="88" height="88">
+        <p class="app-name">Grosso Modo</p>
+        <h1>Un ami vous invite sur Grosso Modo</h1>
+        <p>Grosso Modo, c'est le quiz d'estimation du jour : 5 questions chiffrées, les mêmes pour tout le monde. Devenez amis pour comparer vos scores du jour et suivre le classement de la semaine.</p>
+
+        <div class="panel center">
+          <h2>1. Installez Grosso Modo</h2>
+          <p>Gratuit sur iPhone et Android.</p>
+          <div class="stores">
+            <span id="gm-store-ios" data-grossomodo-store="ios" class="store soon" aria-disabled="true"><span class="store-name">App Store</span><small>Bientôt disponible</small></span>
+            <span id="gm-store-android" data-grossomodo-store="android" class="store soon" aria-disabled="true"><span class="store-name">Google Play</span><small>Bientôt disponible</small></span>
+          </div>
+        </div>
+
+        <div class="panel center" id="bloc-code" hidden>
+          <h2>2. Ajoutez votre ami</h2>
+          <p class="code-ami" id="code-ami"></p>
+          <p>Dans l'app, onglet <strong>Défis</strong>, touchez <strong>Inviter un ami</strong>, puis tapez ce code sous « Ajouter un ami avec son code ». Un compte Apple ou Google vous sera demandé. Le code reste valable 7 jours.</p>
+        </div>
+
+        <p class="hint">Grosso Modo est déjà installée ? Rouvrez ce lien depuis l'application où vous l'avez reçu (Messages, WhatsApp, e-mail…).</p>
       </section>
     </main>
 
