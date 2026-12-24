@@ -8,7 +8,7 @@
  * et ne fait aucune requête réseau.
  */
 var GROSSOMODO_STORE_URLS = {
-  appStore: null,
+  appStore: 'https://apps.apple.com/fr/app/grosso-modo-le-quiz-du-jour/id6845583176',
   googlePlay: null
 };
 
