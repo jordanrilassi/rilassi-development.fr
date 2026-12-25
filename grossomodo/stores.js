@@ -9,7 +9,7 @@
  */
 var GROSSOMODO_STORE_URLS = {
   appStore: 'https://apps.apple.com/fr/app/grosso-modo-le-quiz-du-jour/id6845583176',
-  googlePlay: null
+  googlePlay: 'https://play.google.com/store/apps/details?id=com.rilassi.development.grossomodo'
 };
 
 var GROSSOMODO_STORE_BADGES = {
